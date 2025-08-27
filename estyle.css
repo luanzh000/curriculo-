@@ -1,0 +1,99 @@
+*{
+        margin: 0;
+        padding: 0;
+        list-style: none;        
+    }
+    body{
+        width: 100%;
+        text-align: center;
+        min-height: 100vh;
+        font-weight: bold;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        display: flex;        
+        justify-content: center;
+        align-items: center;}
+
+
+    body h3{
+        color: black;
+    }
+    .container{
+        width: 50%;
+        overflow-y: scroll;
+        height: 90vh;
+        padding: 15px 2%;
+        box-shadow: 0 0 5px #069;
+    }
+    .hr_dados{
+        border-top: medium dashed #069;
+        height: 5px;
+        overflow: visible;
+        padding: 0;
+        text-align: center;
+    }
+    .hr_dados1::after{
+        content: "LUAN FELIPE .S. LEONEL";
+    }
+    .hr_01::after{
+        content: 'objetivo';
+        position: relative;
+        top: -0.1em;
+        font-size: 1.4em;
+        background-color: #fff;
+        display: inline;
+        padding: 0 0.3em;
+    }
+    .hr_02::after{
+        content: 'Primeiros passos';
+        position: relative;
+        top: -0.1em;
+        font-size: 1.4em;
+        background-color: #fff;
+        display: inline;
+        padding: 0 0.3em;
+    }
+    .hr_03::after{
+        content: 'Comeco na programacao';
+        position: relative;
+        top: -0.1em;
+        font-size: 1.4em;
+        background-color: #fff;
+        display: inline;
+        padding: 0 0.3em;
+    }
+    .hr_04::after{
+        content: 'Pais';
+        position: relative;
+        top: -0.1em;
+        font-size: 1.4em;
+        background-color: #fff;
+        display: inline;
+        padding: 0 0.3em;
+    }
+    .hr_05::after{
+        content: 'Um pouco sobre min';
+        position: relative;
+        top: -0.1em;
+        font-size: 1.4em;
+        background-color: #fff;
+        display: inline;
+        padding: 0 0.3em;
+    }
+    .hr_06::after{
+        content: 'Experiencia Profissional';
+        position: relative;
+        top: -0.1em;
+        font-size: 1.4em;
+        background-color: #fff;
+        display: inline;
+        padding: 0 0.3em;
+    }
+    .hr_07::after{
+        content: 'Habilidades';
+        position: relative;
+        top: -0.1em;
+        font-size: 1.4em;
+        background-color: #fff;
+        display: inline;
+        padding: 0 0.3em;
+    }
